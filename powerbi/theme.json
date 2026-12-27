@@ -1,0 +1,13 @@
+{
+  "name": "Hospital Readmission Analysis",
+  "dataColors": [
+    "#1b7a8c",
+    "#d1603d",
+    "#13293d",
+    "#e3a43b",
+    "#8d99ae"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#13293d",
+  "tableAccent": "#13293d"
+}

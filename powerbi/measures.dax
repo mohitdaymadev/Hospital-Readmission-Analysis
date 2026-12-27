@@ -1,0 +1,7 @@
+Total Encounters = COUNT ( fact_encounters[readmit_30] )
+Readmissions = SUM ( fact_encounters[readmit_30] )
+30-day readmission rate % = DIVIDE ( [Readmissions], [Total Encounters] )
+Overall Rate % = CALCULATE ( [30-day readmission rate %], ALL ( fact_encounters ) )
+Gap vs Overall = [30-day readmission rate %] - CALCULATE ( [30-day readmission rate %], ALLSELECTED () )
+Patients = DISTINCTCOUNT ( fact_encounters[patient_id] )
+Avg Stay Days = AVERAGE ( fact_encounters[stay_days] )
